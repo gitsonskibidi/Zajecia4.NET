@@ -1,0 +1,14 @@
+C:\Users\gitson\Desktop\Zajecia4.NET\bin\Debug\net8.0\Zajecia4.NET.exe
+C:\Users\gitson\Desktop\Zajecia4.NET\bin\Debug\net8.0\Zajecia4.NET.deps.json
+C:\Users\gitson\Desktop\Zajecia4.NET\bin\Debug\net8.0\Zajecia4.NET.runtimeconfig.json
+C:\Users\gitson\Desktop\Zajecia4.NET\bin\Debug\net8.0\Zajecia4.NET.dll
+C:\Users\gitson\Desktop\Zajecia4.NET\bin\Debug\net8.0\Zajecia4.NET.pdb
+C:\Users\gitson\Desktop\Zajecia4.NET\obj\Debug\net8.0\Zajecia4.NET.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gitson\Desktop\Zajecia4.NET\obj\Debug\net8.0\Zajecia4.NET.AssemblyInfoInputs.cache
+C:\Users\gitson\Desktop\Zajecia4.NET\obj\Debug\net8.0\Zajecia4.NET.AssemblyInfo.cs
+C:\Users\gitson\Desktop\Zajecia4.NET\obj\Debug\net8.0\Zajecia4.NET.csproj.CoreCompileInputs.cache
+C:\Users\gitson\Desktop\Zajecia4.NET\obj\Debug\net8.0\Zajecia4.NET.dll
+C:\Users\gitson\Desktop\Zajecia4.NET\obj\Debug\net8.0\refint\Zajecia4.NET.dll
+C:\Users\gitson\Desktop\Zajecia4.NET\obj\Debug\net8.0\Zajecia4.NET.pdb
+C:\Users\gitson\Desktop\Zajecia4.NET\obj\Debug\net8.0\Zajecia4.NET.genruntimeconfig.cache
+C:\Users\gitson\Desktop\Zajecia4.NET\obj\Debug\net8.0\ref\Zajecia4.NET.dll
